@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<KNetworkConfig>
+  <PingTimeout>5000</PingTimeout>
+  <TraceRouteMaxHops>30</TraceRouteMaxHops>
+  <DnsTimeout>5000</DnsTimeout>
+  <LogDirectory>logs</LogDirectory>
+  <LogFileName>knetwork.log</LogFileName>
+  <EnableDetailedLogging>True</EnableDetailedLogging>
+  <PingHosts>
+    <Item>8.8.8.8</Item>
+    <Item>1.1.1.1</Item>
+    <Item>google.com</Item>
+  </PingHosts>
+  <TraceRouteHosts>
+    <Item>google.com</Item>
+    <Item>microsoft.com</Item>
+  </TraceRouteHosts>
+  <DnsServers>
+    <Item>8.8.8.8</Item>
+    <Item>1.1.1.1</Item>
+    <Item>208.67.222.222</Item>
+  </DnsServers>
+  <TcpPingTargets>
+    <Item>naderb.org:80</Item>
+    <Item>naderb.org:443</Item>
+  </TcpPingTargets>
+</KNetworkConfig>
