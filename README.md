@@ -85,7 +85,7 @@ This project is open source under the MIT License.
 ## Author
 
 **Nader Barakat**  
-Website: [naderb.org](https://www.naderb.org)
+Website: [https://www.naderb.org](https://www.naderb.org)
 
 ## Known Issues
 
