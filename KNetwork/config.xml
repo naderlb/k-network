@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KNetworkConfig>
+  <PingHosts>
+    <Item>8.8.8.8</Item>
+    <Item>1.1.1.1</Item>
+    <Item>google.com</Item>
+    <Item>microsoft.com</Item>
+  </PingHosts>
+  <TraceRouteHosts>
+    <Item>google.com</Item>
+    <Item>microsoft.com</Item>
+    <Item>cloudflare.com</Item>
+  </TraceRouteHosts>
+  <DnsServers>
+    <Item>8.8.8.8</Item>
+    <Item>1.1.1.1</Item>
+    <Item>208.67.222.222</Item>
+    <Item>9.9.9.9</Item>
+  </DnsServers>
+  <PingTimeout>5000</PingTimeout>
+  <TraceRouteMaxHops>30</TraceRouteMaxHops>
+  <DnsTimeout>5000</DnsTimeout>
+  <LogDirectory>logs</LogDirectory>
+  <LogFileName>knetwork.log</LogFileName>
+  <EnableDetailedLogging>true</EnableDetailedLogging>
+</KNetworkConfig>
+
+
