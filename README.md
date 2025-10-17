@@ -54,22 +54,11 @@ Default targets include:
 - Cloudflare DNS (1.1.1.1) 
 - naderb.org
 
-## Building from Source
+## Download
 
-If you want to compile the source code yourself:
+**Ready to use:** Download `KNetwork.exe` from the [Releases](https://github.com/naderlb/k-network/releases) page.
 
-**Requirements:**
-- Visual Studio 2019/2022 or .NET Framework 4.8 Developer Pack
-- Git
-
-**Steps:**
-```bash
-git clone https://github.com/yourusername/k-network.git
-cd k-network
-dotnet build KNetwork.sln --configuration Release
-```
-
-The compiled executable will be in `KNetwork\bin\Release\KNetwork.exe`
+**Requirements:** Windows 10/11 with .NET Framework 4.8 installed.
 
 ## How to Use
 
@@ -85,23 +74,9 @@ The compiled executable will be in `KNetwork\bin\Release\KNetwork.exe`
 - Use "Clear Log" to clear the display and log files
 - Use "Open Logs" to access the log files for sharing
 
-## Project Structure
-
-```
-K-Network/
-├── KNetwork.sln              # Visual Studio solution
-├── KNetwork/                 # Main project folder
-│   ├── MainForm.cs           # Main application window
-│   ├── Services/             # Network diagnostic services
-│   ├── Configuration/        # Settings management
-│   └── Properties/           # Project properties
-├── config.xml               # Default configuration
-└── README.md                # This file
-```
-
 ## Contributing
 
-Feel free to submit issues and pull requests. For major changes, please open an issue first to discuss what you'd like to change.
+Found a bug or want to add a feature? Feel free to submit issues and pull requests.
 
 ## License
 
